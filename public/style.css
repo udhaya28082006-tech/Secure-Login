@@ -1,0 +1,229 @@
+/* ================================
+   SECURE LOGIN - CYBER THEME
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(0, 255, 170, 0.12), transparent 30%),
+        radial-gradient(circle at 80% 80%, rgba(0, 140, 255, 0.15), transparent 30%),
+        #050b14;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+/* Background grid */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background-image:
+        linear-gradient(rgba(0, 255, 170, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 170, 0.04) 1px, transparent 1px);
+
+    background-size: 40px 40px;
+    pointer-events: none;
+}
+
+/* Main container */
+
+.container {
+    width: 400px;
+    padding: 40px;
+
+    background: rgba(7, 20, 32, 0.92);
+
+    border: 1px solid rgba(0, 255, 170, 0.35);
+    border-radius: 18px;
+
+    box-shadow:
+        0 0 25px rgba(0, 255, 170, 0.12),
+        0 20px 60px rgba(0, 0, 0, 0.6);
+
+    position: relative;
+    z-index: 2;
+}
+
+/* Title */
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+
+    color: #00ffaa;
+
+    font-size: 30px;
+    letter-spacing: 2px;
+
+    text-shadow:
+        0 0 8px rgba(0, 255, 170, 0.7);
+}
+
+.subtitle {
+    text-align: center;
+    color: #8ca3b5;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* Labels */
+
+label {
+    display: block;
+    margin-bottom: 8px;
+
+    color: #b9d0df;
+    font-size: 14px;
+}
+
+/* Input */
+
+input {
+    width: 100%;
+    padding: 14px 15px;
+
+    margin-bottom: 18px;
+
+    background: #091522;
+
+    border: 1px solid #294254;
+    border-radius: 8px;
+
+    color: #ffffff;
+
+    outline: none;
+
+    font-size: 15px;
+
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #00ffaa;
+
+    box-shadow:
+        0 0 0 2px rgba(0, 255, 170, 0.08),
+        0 0 15px rgba(0, 255, 170, 0.18);
+}
+
+/* Buttons */
+
+button {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(
+        90deg,
+        #00ffaa,
+        #00aaff
+    );
+
+    color: #031017;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 20px rgba(0, 255, 170, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Links */
+
+a {
+    color: #00ffaa;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Message */
+
+#message {
+    margin-top: 18px;
+
+    text-align: center;
+
+    color: #00ffaa;
+
+    font-size: 14px;
+}
+
+/* Login/Register switch */
+
+.switch {
+    text-align: center;
+
+    margin-top: 22px;
+
+    color: #849aaa;
+
+    font-size: 14px;
+}
+
+/* Security icon */
+
+.security-icon {
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 2px solid #00ffaa;
+
+    color: #00ffaa;
+
+    font-size: 30px;
+
+    box-shadow:
+        0 0 20px rgba(0, 255, 170, 0.25);
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+
+    .container {
+        width: 90%;
+        padding: 30px 25px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
